@@ -1,0 +1,9 @@
+k=3 n=6 waves=13 status=0 time=0.0s colouring=001101
+k=3 n=7 waves=22 status=2 time=0.0s colouring=None
+k=4 n=12 waves=136 status=0 time=0.1s colouring=000111001101
+k=4 n=13 waves=189 status=2 time=1.5s colouring=None
+k=5 n=20 waves=1333 status=0 time=0.4s colouring=00001111000111001101
+k=5 n=21 waves=1692 status=2 time=7.4s colouring=None
+k=6 n=30 waves=12733 status=0 time=282.8s colouring=000001111100001111000111001101
+k=6 n=31 waves=15335 status=2 time=334.9s colouring=None
+f(3..6) = [7, 13, 21, 31]

@@ -1,0 +1,13 @@
+k=3: witness length 6 mono wave: None
+k=3: backtracking at n=7: colouring exists=False nodes=14 time=0.0s
+k=3: backtracking at n=6: exists=True
+k=4: witness length 12 mono wave: None
+k=4: backtracking at n=13: colouring exists=False nodes=121 time=0.0s
+k=4: backtracking at n=12: exists=True
+k=5: witness length 20 mono wave: None
+k=5: backtracking at n=21: colouring exists=False nodes=1759 time=0.1s
+k=5: backtracking at n=20: exists=True
+k=6: witness length 30 mono wave: None
+k=6: backtracking at n=31: colouring exists=False nodes=46132 time=17.4s
+negative controls: PASS
+VERIFY PASS

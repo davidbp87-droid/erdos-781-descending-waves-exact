@@ -1,0 +1,78 @@
+{
+ "3": {
+  "f": 7,
+  "feasible_at_f_minus_1": {
+   "k": 3,
+   "n": 6,
+   "waves": 13,
+   "status": 0,
+   "seconds": 0.0,
+   "colouring": "001101"
+  },
+  "infeasible_at_f": {
+   "k": 3,
+   "n": 7,
+   "waves": 22,
+   "status": 2,
+   "seconds": 0.0,
+   "colouring": null
+  }
+ },
+ "4": {
+  "f": 13,
+  "feasible_at_f_minus_1": {
+   "k": 4,
+   "n": 12,
+   "waves": 136,
+   "status": 0,
+   "seconds": 0.1,
+   "colouring": "000111001101"
+  },
+  "infeasible_at_f": {
+   "k": 4,
+   "n": 13,
+   "waves": 189,
+   "status": 2,
+   "seconds": 1.5,
+   "colouring": null
+  }
+ },
+ "5": {
+  "f": 21,
+  "feasible_at_f_minus_1": {
+   "k": 5,
+   "n": 20,
+   "waves": 1333,
+   "status": 0,
+   "seconds": 0.4,
+   "colouring": "00001111000111001101"
+  },
+  "infeasible_at_f": {
+   "k": 5,
+   "n": 21,
+   "waves": 1692,
+   "status": 2,
+   "seconds": 7.4,
+   "colouring": null
+  }
+ },
+ "6": {
+  "f": 31,
+  "feasible_at_f_minus_1": {
+   "k": 6,
+   "n": 30,
+   "waves": 12733,
+   "status": 0,
+   "seconds": 282.8,
+   "colouring": "000001111100001111000111001101"
+  },
+  "infeasible_at_f": {
+   "k": 6,
+   "n": 31,
+   "waves": 15335,
+   "status": 2,
+   "seconds": 334.9,
+   "colouring": null
+  }
+ }
+}
